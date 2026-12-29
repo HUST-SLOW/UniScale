@@ -1,0 +1,12 @@
+candle: chunk_of_wax_missing, combined, damaged_corner_of_packaging, different_colour_spot, extra_wax_in_candle, foreign_particals_on_candle, wax_melded_out_of_the_candle, weird_candle_wick
+capsules: bubble, combined
+cashew: burnt, combined, corner_or_edge_breakage, different_colour_spot, middle_breakage, same_colour_spot, small_holes, small_scratches, stuck_together
+chewinggum: chunk_of_gum_missing, combined, corner_missing, scratches, similar_colour_spot
+fryum: burnt, combined, corner_or_edge_breakage, different_colour_spot, fryum_stuck_together, middle_breakage, similar_colour_spot, small_scratches
+macaroni1: chip_around_edge_and_corner, combined, different_colour_spot, similar_colour_spot, small_cracks, small_scratches
+macaroni2: breakage_down_the_middle, color_spot_similar_to_the_object, combined, different_color_spot, small_chip_around_edge, small_cracks, small_scratches
+pcb1: bent, combined, melt, missing, scratch
+pcb2: bent, combined, melt, missing, scratch
+pcb3: bent, combined, melt, missing, scratch
+pcb4: burnt, combined, damage, extra, missing, scratch, wrong_place
+pipe_fryum: burnt, combined, corner_and_edge_breakage, different_colour_spot, similar_colour_spot, small_scratches, stuck_together
