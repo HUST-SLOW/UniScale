@@ -1,0 +1,62 @@
+dataset: visa
+
+paths:
+  data_root: data/visa
+  output_root: outputs
+
+shared:
+  alpha: 4.0
+  initial_padding: 1.0
+  seed: 0
+  device: "cuda:0"
+
+training:
+  seed: null
+  datasets:
+    resolution: 512
+    train_fraction: 0.3333333333333333
+    rotation: true
+    dataloader_num_workers: 0
+    batch_size:
+      gen_train_batch_size: 2
+  models:
+    pretrained_model_name_or_path: model_hub/stable-diffusion-v1-4
+    prompt:
+      anomaly_token_num: 4
+      initializer_token: "defect"
+    lpips_model_path: null
+    lpips_backbone_path: null
+  optimizer:
+    encoder_learning_rate: 0.005
+    gradient_accumulation_steps: 2
+    lr_scheduler: constant
+    lr_warmup_steps: 0
+    lr_num_cycles: 1
+    lr_power: 1.0
+    adam_beta1: 0.9
+    adam_beta2: 0.999
+    adam_weight_decay: 0.01
+    adam_epsilon: 1.0e-8
+    use_8bit_adam: true
+  steps_per_anomaly: 800
+  extra_train_steps: 1
+  csp_weight: 0.001
+  mixed_precision: "no"
+  offset_noise: true
+  report_to: tensorboard
+  logging_dir: logs
+
+mask_generation:
+  datasets:
+    num_images: 1000
+  models:
+    u2net_path: model_hub/u2net/u2net.pth
+  mask_max_attempts: 2000
+
+inference:
+  models:
+    guidance_scale: 7.5
+    initial_inference_steps: 50
+    refinement_inference_steps: 10
+    t_start: 999
+    negative_prompt: " "
